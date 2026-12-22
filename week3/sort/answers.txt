@@ -1,0 +1,20 @@
+sort1 uses: bubble sort
+
+How do you know?: sort1 took only 0.014 seconds on sorted50000.txt but 5.181 seconds on random50000.txt.
+ It was also much slower on reversed5000.txt (0.045 seconds) than on sorted5000.txt (0.003 seconds).
+ This big gap between sorted and unsorted input matches bubble sort, whose best case is Ω(n)
+ because it can stop after one pass with no swaps.
+
+
+sort2 uses:merge sort
+
+How do you know?: sort2 was the fastest on every input.
+It took 0.013 seconds on sorted50000.txt, 0.016 seconds on random50000.txt and 0.013 seconds on reversed50000.txt.
+Its time stays very low even for 50000 numbers, which matches merge sort's O(n log n) running time.
+
+sort3 uses: selection sort
+
+How do you know?: sort3 took about the same time on sorted50000.txt (1.864 seconds), random50000.txt (1.828 seconds)
+and reversed50000.txt (1.995 seconds).
+It is slow even on an already sorted list, because selection sort always checks every remaining number,
+so its best and worst cases are both n squared. This matches selection sort. 

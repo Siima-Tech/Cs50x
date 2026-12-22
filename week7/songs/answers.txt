@@ -1,0 +1,19 @@
+If songs.db contains the top 100 songs of one listener from 2018,
+how would you characterize their audio aura?
+
+The listener's top songs have an average energy of about 0.66,
+a valence of about 0.48 and a danceability of about 0.72.
+Energy and danceability are high, so the listener prefers upbeat, rhythmic songs that are good for moving to.
+Valence is in the middle, so the songs are neither clearly happy nor clearly sad.
+Their aura would be energetic and danceable, with a balanced mood.
+
+Hypothesize about why the way you've calculated this aura might not be very representative of the listener.
+What better ways of calculating this aura would you propose?
+
+Averages can hide the real picture.
+A listener who loves very sad songs and very happy songs would get a middle valence, even though they never listen to anything neutral.
+The average also treats all 100 songs equally, even if the listener played one song 500 times and another only 5 times.
+The data may also come from only one period, and some songs may be played by a friend,
+in the background or on shuffle, so they do not reflect real taste.
+A better method would weight each song by how many times it was played, use the median or the spread (not only the average),
+and look at several time periods or moods, such as morning and evening listening, to build a more detailed aura.
